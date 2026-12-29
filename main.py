@@ -8,7 +8,7 @@ import urllib.request
 # The trycloudflare hostname may change or expire.
 ENDPOINT = (
     "https://mustang-homeless-journalism-connection.trycloudflare.com"
-    "/web/post/UCz9li2hCp-aE1notlZcb94Q"
+    "/web/post/UCQookpoLNSGkO8YOMSBUNVQ"
 )
 TAB_ID = "my8qgbq39seby60out"
 TOKEN = os.environ["WEBGRIND_TOKEN"]
