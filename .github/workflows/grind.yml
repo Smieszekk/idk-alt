@@ -26,7 +26,7 @@ jobs:
       - name: Run WebGrind grinder
         env:
           WEBGRIND_TOKEN: ${{ secrets.WEBGRIND_TOKEN }}
-        run: timeout 5h45m python -u main.py || [ $? -eq 124 ]
+        run: timeout 345m python -u main.py || [ $? -eq 124 ]
 
   restart:
     needs: grind
